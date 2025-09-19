@@ -1,0 +1,34 @@
+//Algoritmo divisão com fração
+#include <stdio.h>
+
+int main() 
+{
+    //Declaração de variaveis
+    float numerador; //Numerador para a divisão da fração
+    float denominador; //Denominador para a divisão da fração
+    float resultado; //Resultado da divisão
+
+    //Entrada de dados
+    printf("Digite o numerador: ");
+    scanf("%f", &numerador);
+
+    //Faz a entrada do denominador com crítica (testa se é zero)
+    do {
+        printf("Digite o denominador (diferente de zero): ");
+        scanf("%f", &denominador);
+
+        if (denominador == 0) {
+            printf("Erro: divisao por zero \n");
+        }
+
+    } while (denominador == 0);  //Repete se o valor for zero
+
+    //Realiza a divisão
+    resultado = numerador / denominador;
+    
+    //Saida de dados
+    printf("Resultado da divisão: %.2f", resultado);
+    
+    return 0;
+    
+}    
